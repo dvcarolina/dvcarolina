@@ -1,6 +1,6 @@
 # 🎲 Ana de Andrade
 
-**`Estudante de Sistemas de Informação`**
+**`Information Systems Studant`**
 
 <div align="center">
   <a href="https://git.io/typing-svg">
