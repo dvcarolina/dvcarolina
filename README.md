@@ -8,7 +8,11 @@
   </a>
 </div>
 
-Sou Ana Carolina, tenho 20 anos, sou Técnica em Administração formada pelo Instituto Federal de Minas Gerais(IFMG) e estou cursando Sistemas de Informação na Universidade Federal de Ouro Preto (UFOP). Sou uma constante aprendiz, fascinada pelos estudos em tecnologia.
+At 20, my journey has been driven by a mix of business logic and a deep fascination for technology. It all started with a technical degree in Administration at IFMG, which gave me a great foundation in how organizations work.
+
+However, my curiosity for building things led me to Information Systems at UFOP, and I haven't looked back since. Currently, I'm lucky enough to be putting all that energy into practice as an intern at CI&T, where I’m constantly learning and evolving.
+
+I’m a lifelong learner who’s always excited about the next challenge in tech!
 
 <img align="center" alt="" src="./src/header-gif.gif">
 
